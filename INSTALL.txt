@@ -1,0 +1,52 @@
+RTZ No NPC Mod v0.1.5
+======================
+Requires VISE 1.0.1 with the Luau plugin.
+For offline GTA VI Story Mode, game build 1.0.2.1.
+
+Before playing
+--------------
+Save your game. Player vehicles left outside may despawn, especially in
+Empty world. Store any vehicle you want to keep in a garage first.
+Avoid running another crowd or traffic mod at the same time.
+
+Install
+-------
+Close the game and launcher. If you used the v0.1.4 test plugin, move
+plugins\rtz_nonpc_engine.asi outside the game folder before upgrading.
+
+RTZ Mod Manager
+1. Select the VISE folder that contains vise.ini and vise-bundle.json.
+2. Click Check for updates, then open Mod library > Available.
+3. Choose RTZ No NPC Mod and click Install.
+
+Manual install
+Merge the scripts folder from RTZ-No-NPC-v0.1.5-Windows-x64.zip into
+the folder containing vise.ini. Keep these relative paths intact.
+  scripts\rtz_nonpc.luau
+  scripts\lib\rtz_nonpc_config.luau
+
+Controls and modes
+------------------
+F1 toggles the mod. Turn it off for normal NPCs and traffic.
+Ctrl + F1 cycles modes while the mod is on. Your choice is remembered.
+VISE menu > Extensions & Custom Menus > RTZ NPC MOD
+
+No pedestrians    Removes NPCs on foot and keeps traffic moving.
+Empty world       Clears street pedestrians and NPC traffic. Default.
+Quiet streets     Reduces crowds and traffic to about 30% of normal.
+Busy streets      Increases crowds and traffic to about twice normal.
+
+Initial cleanup can take up to 30 seconds. You may notice a few stutters
+or longer frame times while the mod clears NPCs and traffic that have
+already loaded. An occasional NPC may still spawn briefly. With Remove
+leftovers enabled (the default), the mod clears it as it comes into range.
+
+Story characters and indoor shop staff may remain. By default, the mod
+pauses during missions and cutscenes. If normal traffic does not resume
+after switching off, restart the game.
+
+Remove
+------
+Switch the mod off with F1 and close the game. Use Manage > Remove for
+a managed installation. For a manual installation, remove the two Luau
+files listed above. Look for RTZ NPC MOD in vise.log for troubleshooting.
